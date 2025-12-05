@@ -1,0 +1,6 @@
+@RefAPP_HostAddress = http://localhost:5078
+
+GET {{RefAPP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
